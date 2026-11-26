@@ -6,7 +6,7 @@ a copy and shows it to you before writing anything.
 
 This repository hosts the **Windows installer** and the **release notes**. The source code is not public.
 
-Website: https://white-bay-0e2cdd403.3.azurestaticapps.net
+Website: https://www.nandra-ai.com
 
 ## Download
 
@@ -54,9 +54,9 @@ Installing Nandra is free, and reading and explaining projects is free. Changing
 PC), bought from inside the app: open the license card in the side bar and pick a monthly or yearly plan. Orders are
 processed by Paddle.com, our merchant of record.
 
-- [Terms of Service](https://white-bay-0e2cdd403.3.azurestaticapps.net/terms.html)
-- [Privacy Policy](https://white-bay-0e2cdd403.3.azurestaticapps.net/privacy.html)
-- [Refund Policy](https://white-bay-0e2cdd403.3.azurestaticapps.net/refund.html)
+- [Terms of Service](https://www.nandra-ai.com/terms.html)
+- [Privacy Policy](https://www.nandra-ai.com/privacy.html)
+- [Refund Policy](https://www.nandra-ai.com/refund.html)
 
 ## Privacy
 
