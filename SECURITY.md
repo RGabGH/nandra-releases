@@ -1,7 +1,7 @@
 # Security
 
 If you find a security problem in Nandra or in its license service, please **do not open a public issue**. Write to
-[gabriraf@gmail.com](mailto:gabriraf@gmail.com) with a description and the steps to reproduce it; you will get an
+[support@nandra-ai.com](mailto:support@nandra-ai.com) with a description and the steps to reproduce it; you will get an
 answer within a few working days.
 
 Only the latest release receives security fixes.

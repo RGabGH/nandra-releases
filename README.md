@@ -65,7 +65,7 @@ your own Claude Code. Neither the app nor the license server receives your proje
 
 ## Support
 
-Write to [gabriraf@gmail.com](mailto:gabriraf@gmail.com), or open an
+Write to [support@nandra-ai.com](mailto:support@nandra-ai.com), or open an
 [issue](https://github.com/RGabGH/nandra-releases/issues) for bugs (please never attach customer projects or license
 keys to a public issue).
 
