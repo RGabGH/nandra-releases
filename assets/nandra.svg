@@ -13,7 +13,43 @@
      ==============================================================================
 -->
 
-<svg xmlns="http://www.w3.org/2000/svg" class="nm" viewBox="0 0 300 360" role="img" aria-label="Nandra, la mascotte">
+<svg xmlns="http://www.w3.org/2000/svg" class="nm" viewBox="0 0 300 360" role="img" aria-label="Nandra, the mascot">
+  <style>
+    /* standalone copy for the README: colours of the default outfit (steel + safety yellow) and the idle
+       animations of landing/mascot/mascot.css, so the image needs no outside stylesheet */
+    .nm { --nm-ink: #23272E; --nm-body: #D7DCE2; --nm-body2: #AEB6C0; --nm-metal: #8E97A3;
+          --nm-acc: #F5B700; --nm-acc2: #3A4350; --nm-bow: #FF6A3D; --nm-cheek: #FF6A3D;
+          --nm-screen: #141A21; --nm-glow: #FFC53D; --nm-glow2: #5CE1FF; overflow: visible; }
+    .nm .nm-c-ink { fill: var(--nm-ink); } .nm .nm-c-body { fill: var(--nm-body); }
+    .nm .nm-c-body2 { fill: var(--nm-body2); } .nm .nm-c-metal { fill: var(--nm-metal); }
+    .nm .nm-c-acc { fill: var(--nm-acc); } .nm .nm-c-acc2 { fill: var(--nm-acc2); }
+    .nm .nm-c-bow { fill: var(--nm-bow); } .nm .nm-c-cheek { fill: var(--nm-cheek); }
+    .nm .nm-c-screen { fill: var(--nm-screen); } .nm .nm-c-glow { fill: var(--nm-glow); }
+    .nm .nm-c-glow2 { fill: var(--nm-glow2); }
+    .nm .nm-s-ink { stroke: var(--nm-ink); } .nm .nm-s-acc { stroke: var(--nm-acc); }
+    .nm .nm-s-glow { stroke: var(--nm-glow); } .nm .nm-s-body2 { stroke: var(--nm-body2); }
+    .nm .nm-bot { stroke: var(--nm-ink); }
+    .nm * { transform-box: view-box; }
+    .nm .nm-bot { animation: nm-float 3.2s ease-in-out infinite; }
+    .nm .nm-shadow { transform-origin: 150px 342px; animation: nm-shadow 3.2s ease-in-out infinite; }
+    @keyframes nm-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+    @keyframes nm-shadow { 0%, 100% { transform: scaleX(1); opacity: .28; } 50% { transform: scaleX(.8); opacity: .16; } }
+    .nm .nm-eye { transform-box: fill-box; transform-origin: center; animation: nm-blink 4.5s infinite; }
+    @keyframes nm-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+    .nm .nm-lamp { opacity: .22; }
+    .nm .nm-lamp-g { opacity: 1; animation: nm-lamp-scan 8s steps(1) infinite; }
+    @keyframes nm-lamp-scan { 0% { opacity: 1; } 95% { opacity: .22; } 97% { opacity: 1; } }
+    .nm .nm-tail { transform-origin: 226px 104px; animation: nm-sway 3.2s ease-in-out infinite; }
+    @keyframes nm-sway { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(7deg); } }
+    .nm .nm-led { animation: nm-led 1.2s steps(1) infinite; }
+    .nm .nm-led.nm-l2 { animation-delay: .4s; } .nm .nm-led.nm-l3 { animation-delay: .8s; }
+    .nm .nm-led.nm-l4 { animation-delay: .2s; }
+    @keyframes nm-led { 0% { opacity: 1; } 50% { opacity: .2; } }
+    .nm .nm-arm-r { transform-origin: 206px 228px; }
+    .nm .nm-arm-l { transform-origin: 94px 228px; animation: nm-arm 3.2s ease-in-out infinite; }
+    @keyframes nm-arm { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-4deg); } }
+    .nm .nm-dots { opacity: 0; }
+  </style>
   <!-- Nandra, the mascot. Single source for the landing (mascot.js) and the app (frontend Mascot.tsx): colours,
        outfits and animations are in mascot.css. Drawn from docs/brand/mascot/nandra-mascotte.html. -->
   <defs>
