@@ -32,6 +32,24 @@ a copy and shows it to you before writing anything.
 
 This repository hosts the **Windows installer** and the **release notes**. The source code is not public.
 
+## See it at work
+
+One request, *"Add a low oil level alarm: new input OIL_LOW, alarm active after 2 s, reset with PB_RESET like the
+others, HMI alarm text in Italian, English and Turkish"*. Nandra finds a free input, adds the rung next to the other
+alarms, writes the HMI texts in three languages and tells you what to check. Nothing is written yet: the change waits
+in the right panel for **Apply** or **Discard**.
+
+<p align="center">
+  <img src="assets/nandra-chat.png" alt="Nandra chat: the request, the steps on the project, the answer and the change waiting for Apply" width="900" />
+</p>
+
+Before applying, the change preview shows exactly what changes, in Sysmac terms: variables added and removed, the new
+rung, the HMI alarm.
+
+<p align="center">
+  <img src="assets/nandra-preview.png" alt="Change preview: global variables, the new rung in section Allarmi and the changed HMI alarm" width="900" />
+</p>
+
 ## Download
 
 **[Download Nandra for Windows](https://github.com/RGabGH/nandra-releases/releases/latest/download/Nandra-Setup.exe)**
