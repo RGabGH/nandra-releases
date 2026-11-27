@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/nandra.svg" alt="Nandra, the PLC assistant" width="170" />
+  <img src="assets/nandra-mascot.svg" alt="Nandra, the PLC assistant" width="170" />
 </p>
 
 <h1 align="center">Nandra</h1>
