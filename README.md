@@ -40,14 +40,14 @@ alarms, writes the HMI texts in three languages and tells you what to check. Not
 in the right panel for **Apply** or **Discard**.
 
 <p align="center">
-  <img src="assets/nandra-chat.png" alt="Nandra chat: the request, the steps on the project, the answer and the change waiting for Apply" width="900" />
+  <img src="assets/screenshot-chat.png" alt="Nandra chat: the request, the steps on the project, the answer and the change waiting for Apply" width="900" />
 </p>
 
 Before applying, the change preview shows exactly what changes, in Sysmac terms: variables added and removed, the new
 rung, the HMI alarm.
 
 <p align="center">
-  <img src="assets/nandra-preview.png" alt="Change preview: global variables, the new rung in section Allarmi and the changed HMI alarm" width="900" />
+  <img src="assets/screenshot-preview.png" alt="Change preview: global variables, the new rung in section Allarmi and the changed HMI alarm" width="900" />
 </p>
 
 ## Download
